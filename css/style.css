@@ -98,17 +98,17 @@ figcaption{
 
     body{
         background-color: #111111;
-        color: #f5f5dc;
+        color: #ffffff;
     }
 
     figure{
         background-color: #222222;
-        color: #ffff99;
+        color: #ffffff;
         border-color: black;
     }
 
     a{
-        color: #ffff99;
+        color: #ffffff;
     }
 }
 
@@ -118,7 +118,7 @@ footer{
 }
 
 a{
-    color: black;
+    color: #00008b;
     text-decoration: none;
     font-weight: bold;
 }
